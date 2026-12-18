@@ -1,34 +1,37 @@
-OW2 Route & Roster Utility هي أداة مكتبية مساعدة للاعبي Overwatch 2 تجمع أهم الأدوات في واجهة واحدة سريعة:
+# OW2 Route & Roster Utility
 
-اللغات والتخصيص: تدعم 3 لغات (العربية باتجاه RTL، الإنجليزية، والإسبانية) مع تغيير لون الثيم (Accent Color) وحفظ الإعدادات تلقائياً.
+سويت هذي الأداة البسيطة لنظام **Windows** عشان تجمع أهم الأشياء اللي أحتاجها وأنا ألعب **Overwatch 2** في مكان واحد وبدون تشتيت. فيها **3 لغات** (عربي، إنجليزي، وإسباني) وتقدر تغير لون الثيم من الإعدادات على راحتك.
 
-الاختيار العشوائي والبروفايلات: اختيار بطل عشوائي حسب الدور (Tank / DPS / Support / Flex) مع تحديات، قائمة استبعاد، وحفظ بروفايلات خاصة.
+### وش تقدر تسوي فيها؟
+- **اختيار أبطال عشوائي:** مع قائمة استبعاد (Blacklist)، بروفايلات تحفظها، وتحديات خفيفة لو تبي تغيّر جو.
+- **سجل مباريات + وضع مصغّر:** تحفظ آخر 20 مباراة وتتابع الفوز والخسارة والتعادل باختصارات سريعة (`F9` فوز | `F10` خسارة | `F11` نافذة مصغّرة مثبتة فوق الشاشة).
+- **مساعد الكاونتر والتشكيلة:** يقترح لك كاونترات ضد الخصم، ويحلل تناسق فريقك (الهيل، الحركة، التغطية الجوية، والـ CC).
+- **خرائط وخطط:** 33 خريطة مع شرح خطط (Dive / Brawl / Poke / Boop) لطورَي 5v5 و 6v6.
+- **إحصائيات الأبطال:** نسب الفوز والخسارة والاختيار مباشرة من [OverFast API](https://overfast-api.tekrop.fr/).
+- **فحص تأخر AWS:** يعطيك قراءة تقريبية لزمن الاتصال بمناطق AWS (البحرين، أوروبا، أمريكا، آسيا).
 
-سجل المباريات والوضع المصغّر: تتبع آخر 20 مباراة مع عداد فوز/خسارة/تعادل واختصارات سريعة (F9 فوز | F10 خسارة | F11 نافذة مصغّرة مثبتة فوق الشاشة).
+> **تنويه سريع:** الأداة غير تابعة لـ Blizzard أبداً. **ميزة حظر السيرفرات مقفلة حالياً ومُعطّلة مؤقتاً** لين ما تتوفر عناوين IP مؤكدة لسيرفرات Overwatch الفعلية (موجود بس زر لإزالة أي قواعد جدار ناري قديمة). استعنت بشوية AI في ترتيب الكود، وباقي الشغل والتجربة مني.
 
-إحصائيات الأبطال (OverFast API): عرض نسب الفوز والاختيار والخسارة مع فرز وبحث سريع وحفظ نسخة محلية.
+---
 
-مساعد الكاونتر وباني التشكيلة: ترشيح أبطال مضادين ضد تشكيلة الخصم، وفاحص تناسق الفريق (5v5) للأسلوب والحركة والهيل والـ CC.
+# English
 
-دليل الخرائط والخطط: تغطية لـ 33 خريطة مع شرح خطط اللعب (Dive / Brawl / Poke / Boop) للنظامين 5v5 و 6v6.
+I built this lightweight **Windows** companion app to keep the tools I actually use while playing **Overwatch 2** in one clean place. It supports **3 languages** (Arabic with RTL, English, and Spanish) and lets you pick your own accent color from the settings.
 
-فحص التأخر وحظر السيرفرات: الأداة تقيس تأخر الاتصال التقريبي بخدمات AWS الإقليمية فقط، وميزة حظر السيرفرات مقفلة ومُعطّلة حالياً لحين توفر نطاقات IP مؤكدة لخوادم Overwatch الفعلية (يوجد زر لإزالة أي قواعد جدار ناري سابقة فقط).
+### What's inside?
+- **Hero Randomizer:** Role-based random picks with a blacklist, saved profiles, and optional challenges.
+- **Match History & Mini Overlay:** Tracks your last 20 matches with a Win/Loss/Draw counter and quick hotkeys (`F9` Win | `F10` Loss | `F11` pinned mini-overlay).
+- **Counter & Synergy Helper:** Suggests counters against enemy heroes and checks 5v5 team synergy (healing, mobility, hitscan, and CC).
+- **Maps & Comp Guides:** 33 maps covered with Dive / Brawl / Poke / Boop guides for both 5v5 and 6v6.
+- **Global Hero Stats:** Win, loss, and pick rates pulled from [OverFast API](https://overfast-api.tekrop.fr/).
+- **AWS Latency Check:** Measures approximate TCP latency to AWS regions (Bahrain, Europe, North America, Asia).
 
+> **Heads-up:** Not affiliated with or endorsed by Blizzard Entertainment. **Server blocking is currently locked/disabled** until verified Overwatch server IP ranges are available (only a button to clear old firewall rules is active). Built with a little help from AI for organizing parts of the code.
 
+---
 
-OW2 Route & Roster Utility is a desktop companion app for Overwatch 2 that packs essential tools into one fast interface:
-
-Languages & Customization: Supports 3 languages (Arabic with RTL, English, and Spanish), customizable accent colors, and auto-saved preferences.
-
-Hero Randomizer & Profiles: Pick random heroes by role (Tank / DPS / Support / Flex) with optional challenges, hero exclusions, and saved custom profiles.
-
-Match History & Mini Overlay: Tracks your last 20 matches with a Win/Loss/Draw counter and quick hotkeys (F9 Win | F10 Loss | F11 Always-on-top mini overlay).
-
-Global Hero Stats (OverFast API): View win, loss, and pick rates with sorting, search, and local caching.
-
-Smart Counter & Team Builder: Suggests counters against enemy comps and evaluates 5v5 team synergy (playstyle, mobility, healing, anti-air, and CC).
-
-Map & Comp Guides: Covers 33 maps with strategy guides (Dive / Brawl / Poke / Boop) for both 5v5 and 6v6.
-
-Latency Check & Server Blocking: Measures approximate TCP latency to AWS regions only. Server blocking is currently locked/disabled until verified Overwatch game server IP ranges are available (only a button to remove previous firewall rules is enabled).
+### التشغيل السريع / Quick Start
+```bash
+pip install -r requirements.txt
+python ow_helper.py
 <img width="1033" height="781" alt="image" src="https://github.com/user-attachments/assets/1db6d187-b43f-4db4-9e95-0113969d3ab7" />
