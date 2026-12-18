@@ -35,4 +35,3 @@ I built this lightweight **Windows** companion app to keep the tools I actually 
 pip install -r requirements.txt
 python ow_helper.py
 <img width="1033" height="781" alt="image" src="https://github.com/user-attachments/assets/1db6d187-b43f-4db4-9e95-0113969d3ab7" />
-<img width="1033" height="781" alt="لقطة شاشة 2026-12-18 211754" src="https://github.com/user-attachments/assets/1474e9d7-b1c4-44cb-9976-1bb46fe3169c" />
