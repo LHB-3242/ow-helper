@@ -29,3 +29,4 @@ Stats & Tracking: Global hero stats via OverFast API, daily match history (last 
 AWS Region Latency: Approximate TCP latency checks for AWS regions (Bahrain, Europe, North America, Asia).
 
 Disclaimer: Not affiliated with or endorsed by Blizzard Entertainment. Windows only. Built with a bit of AI assistance; hero statistics are powered by OverFast API.
+<img width="1033" height="781" alt="image" src="https://github.com/user-attachments/assets/1db6d187-b43f-4db4-9e95-0113969d3ab7" />
