@@ -36,4 +36,3 @@ I built this lightweight **Windows** companion app to keep the tools I actually 
 ```bash
 pip install -r requirements.txt
 python ow_helper.py
-<img width="1033" height="781" alt="image" src="https://github.com/user-attachments/assets/1db6d187-b43f-4db4-9e95-0113969d3ab7" />
